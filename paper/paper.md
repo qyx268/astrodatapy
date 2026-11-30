@@ -143,9 +143,6 @@ analyses.
 
 # AI usage disclosure
 
-<!-- CONFIRM (author): that you reviewed every change, and that nothing before November 2026 used generative AI
-     (no other AI tools, e.g. Copilot or chat assistants). JOSS treats an inaccurate disclosure as an ethics issue. -->
-
 The work of November 2026 that led to versions 1.0.0 to 2.4.0 was done with the assistance
 of Claude Code (Anthropic), using the Claude Opus 5.5 model; every commit it co-authored
 carries a `Co-Authored-By` trailer. It assisted with porting the package to Python 3 and modern
@@ -165,6 +162,5 @@ their contributions to the package, and Emanuele Maria Ventura for issues and di
 that improved it. We gratefully acknowledge the HPC support from OzSTAR and
 Gadi in Australia. YQ is supported by the Australian Research Council (ARC) Discovery Early
 Career Researcher Award (DECRA) through fellowship #DE240101129.
-<!-- CONFIRM (author): if anyone above becomes a co-author, move them from here to the author list. -->
 
 # References
