@@ -72,14 +72,10 @@ as 21CMMC [@Greig2015; @Park2019] bundle the few datasets their likelihoods use.
 Compilations of a single observable collect one kind of measurement, such as the quasar
 luminosity functions homogenised by @Shen2020 or the published upper limits on the 21-cm power
 spectrum from reionization and cosmic dawn in `eor_limits` [@eorlimits], which provides them
-as human-readable files with plotting tools. The closest general-purpose tool is CoReCon [@Garaldi2023], a pip-installable
-collection of reionization constraints (ionized fraction, photoionization rate, mean free
-path, IGM temperature, UV luminosity functions and others) that records references and
-limits. CoReCon stores each quantity in one fixed unit, does not convert between Hubble
-parameters or IMFs, and does not cover stellar or black hole mass functions or scaling
-relations. Archives such as VizieR [@Ochsenbein2000], accessed with astroquery
-[@Ginsburg2019], serve published catalogues and tables rather than curated, homogenised
-constraints.
+as human-readable files with plotting tools. The closest general-purpose tool is CoReCon
+[@Garaldi2023], a community collection of reionization constraints. `astrodatapy` aims to
+handle the data more directly: it keeps each measurement as published, records its conventions,
+and converts it to the user's conventions when it is loaded.
 
 # Software design
 
@@ -91,7 +87,14 @@ that documents the source. Plain text was chosen over a binary or database forma
 every value can be read, diffed and reviewed in a pull request, and so that contributors can
 add data without writing code. Datasets keep their published values rather than values
 pre-converted to one convention: the provenance stays checkable against the paper, and any
-target convention can be requested.
+target convention can be requested (\autoref{fig:example}).
+
+![Four of the 29 quantities in `astrodatapy` 2.4.0, all converted to $h = 0.6751$: (a) the galaxy
+stellar mass function at $z = 0$ and (c) the black hole–bulge mass relation, with stellar masses
+converted to a @Chabrier2003 IMF; (b) the black hole mass function at $z = 0$; (d) the
+volume-averaged neutral hydrogen fraction of the IGM against redshift, with simulation curves in
+grey. Arrows mark upper and lower limits. Produced by `paper/make_figure1.py` with Matplotlib
+[@Hunter2007].\label{fig:example}](figure1.png)
 
 Four loader classes cover the shapes of the data: `number_density` for distribution functions
 at a given redshift, `correlation` for scaling relations, `clustering` for correlation lengths
@@ -120,12 +123,6 @@ conventional measurements; orange: JWST-selected faint AGN and Little Red Dots; 
 at $z = 5$–15 in `astrodatapy` 2.4.0, converted to $h = 0.6751$, as drawn by the package's
 `combine.ipynb` notebook without its combined constraints. Arrows mark upper limits. Produced by
 `paper/make_figure2.py`.\label{fig:uvlf}](figure2.png)
-
-![Four of the 29 quantities in `astrodatapy` 2.4.0, all converted to $h = 0.6751$: (a) the galaxy
-stellar mass function at $z = 0$ and (c) the black hole–bulge mass relation, with stellar masses
-converted to a @Chabrier2003 IMF; (b) the black hole mass function at $z = 0$; (d) the volume-averaged neutral hydrogen fraction of the IGM against redshift, with
-simulation curves in grey. Arrows mark upper and lower limits. Produced by `paper/make_figure1.py`
-with Matplotlib [@Hunter2007].\label{fig:example}](figure1.png)
 
 # Research impact statement
 
