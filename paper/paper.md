@@ -9,13 +9,13 @@ tags:
   - intergalactic medium
 authors:
   - name: Yuxiang Qin
-    orcid: 0000-0000-0000-0000   # CONFIRM: your ORCID
+    orcid: 0000-0002-4314-1810
     affiliation: 1
   - name: Manodeep Sinha
     orcid: 0000-0002-4845-1228
     affiliation: 2
 affiliations:
-  - name: The Australian National University, Australia   # CONFIRM: school/centre
+  - name: Research School of Astronomy and Astrophysics, Australian National University, Canberra, ACT 2611, Australia
     index: 1
   - name: "Australia's Climate Simulator (ACCESS-NRI), Australian National University, Canberra, ACT, Australia"
     index: 2
@@ -30,7 +30,7 @@ statistical measurements of the galaxy and quasar populations and of the interga
 medium (IGM): how many galaxies there are per unit volume at a given stellar mass or
 luminosity, how their properties correlate, and how the ionization state and temperature of
 the IGM evolve with redshift. `astrodatapy` is a Python package that collects these
-measurements in one place. Version 2.3.0 holds 307 datasets from 187 papers in 29 quantities:
+measurements in one place. Version 2.4.0 holds 307 datasets from 187 papers in 29 quantities:
 stellar mass, star formation rate, ultraviolet (UV) and [O III] luminosity functions of
 galaxies; quasar luminosity functions in the UV, optical, X-ray and bolometric luminosity and
 black hole mass functions; scaling relations such as the black hole–bulge, Tully–Fisher,
@@ -44,7 +44,7 @@ near a target redshift and returns it converted to the Hubble parameter, initial
 
 The measurements a model is compared with are published in heterogeneous forms. Number
 densities are given per Mpc$^3$ or per $h^{-3}$ Mpc$^3$ for different values of the Hubble
-parameter $h$; stellar masses and star formation rates assume a @Salpeter1955, @Kroupa2001 or
+parameter $h$ [@Croton2013]; stellar masses and star formation rates assume a @Salpeter1955, @Kroupa2001 or
 @Chabrier2003 IMF; luminosity functions use different magnitude systems and bands; quantities
 are tabulated in linear or logarithmic form with symmetric, asymmetric or logarithmic errors;
 some points are upper or lower limits; lengths are comoving or proper; some results are only
@@ -64,8 +64,7 @@ reproduced and traced back to the literature.
 
 Several simulation codes ship the observational data they are compared with: the
 semi-analytic models Shark [@Lagos2018], Galacticus [@Benson2012] and L-Galaxies
-[@Henriques2015], the empirical model UniverseMachine [@Behroozi2019], and the analysis
-pipeline of the SWIFT code [@Schaller2024] (its `velociraptor-comparison-data` repository).
+[@Henriques2015], and the empirical model UniverseMachine [@Behroozi2019].
 These collections serve one code: the data are converted to that code's assumptions in
 advance, or the corrections for $h$ and the IMF are written into the script that reads each
 dataset, and they are not distributed as libraries for other codes. Inference frameworks such
@@ -111,14 +110,20 @@ hand-computed values, and executes the example notebooks; it runs on Python 3.7 
 continuous integration, and the documentation, built on every change, executes the
 notebooks and generates a catalogue of all datasets from the `info.txt` files. One notebook
 combines the high-redshift galaxy and quasar UV and [O III] luminosity functions into binned
-constraints, archived on Zenodo [@Qin2026zenodo].
+constraints, archived on Zenodo [@Qin2026zenodo]; \autoref{fig:uvlf} shows the UV measurements
+it combines.
 
-![Four of the 29 quantities in `astrodatapy` 2.3.0, as loaded with $h = 0.6751$: (a) the
-galaxy stellar mass function at $z = 0$, converted to a @Chabrier2003 IMF; (b) the galaxy UV
-luminosity function at $z = 7$; (c) the quasar UV luminosity function at $z = 6$; (d) the
-volume-averaged neutral hydrogen fraction of the IGM against redshift, with simulation curves
-in grey. Arrows mark upper and lower limits. Produced by `paper/make_figure.py` with Matplotlib
-[@Hunter2007].\label{fig:example}](figure.png)
+![Rest-frame UV luminosity functions of galaxies (blue; 18 papers) and of quasars and AGN (red:
+conventional measurements; orange: JWST-selected faint AGN and Little Red Dots; 26 papers in total)
+at $z = 5$–15 in `astrodatapy` 2.4.0, converted to $h = 0.6751$, as drawn by the package's
+`combine.ipynb` notebook without its combined constraints. Arrows mark upper limits. Produced by
+`paper/make_figure2.py`.\label{fig:uvlf}](figure2.png)
+
+![Four of the 29 quantities in `astrodatapy` 2.4.0, all converted to $h = 0.6751$: (a) the galaxy
+stellar mass function at $z = 0$ and (c) the black hole–bulge mass relation, with stellar masses
+converted to a @Chabrier2003 IMF; (b) the black hole mass function at $z = 0$; (d) the volume-averaged neutral hydrogen fraction of the IGM against redshift, with
+simulation curves in grey. Arrows mark upper and lower limits. Produced by `paper/make_figure1.py`
+with Matplotlib [@Hunter2007].\label{fig:example}](figure1.png)
 
 # Research impact statement
 
@@ -145,9 +150,9 @@ analyses.
 <!-- CONFIRM (author): that you reviewed every change, and that nothing before November 2026 used generative AI
      (no other AI tools, e.g. Copilot or chat assistants). JOSS treats an inaccurate disclosure as an ethics issue. -->
 
-The work of November 2026 that led to versions 1.0.0 to 2.3.0 was done with the assistance
-of Claude Code (Anthropic), using the Claude Opus 5.5 model; the 74 commits it co-authored
-carry a `Co-Authored-By` trailer. It assisted with porting the package to Python 3 and modern
+The work of November 2026 that led to versions 1.0.0 to 2.4.0 was done with the assistance
+of Claude Code (Anthropic), using the Claude Opus 5.5 model; every commit it co-authored
+carries a `Co-Authored-By` trailer. It assisted with porting the package to Python 3 and modern
 packaging, writing tests, continuous integration and documentation, auditing existing
 datasets against their source papers, transcribing tables and reading curves from published
 figures for new datasets, and drafting this paper. YQ reviewed every change; from
