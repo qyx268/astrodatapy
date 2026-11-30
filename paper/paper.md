@@ -95,15 +95,17 @@ target convention can be requested.
 
 Four loader classes cover the shapes of the data: `number_density` for distribution functions
 at a given redshift, `correlation` for scaling relations, `clustering` for correlation lengths
-and `evolution` for quantities tabulated against redshift. Each returns a `pandas` [@McKinney2010]
-table of datasets whose data are `numpy` [@Harris2020] arrays of values with upper and lower
-bounds, together with flags for upper and lower limits, the dataset type and the method. The
-conversions are applied in a fixed order (in `number_density`: evaluation of parametric fits,
-IMF, magnitude band, error format, limits, logarithm, normalisation and Hubble parameter), so
-a new dataset needs only a row of metadata. Upper limits are ordinary rows whose errors are written as
-not-a-number; they survive every conversion and are flagged at the end. Simulation curves are
-stored in the same format and marked `data_sim`, so they can be drawn next to the
-measurements without being mistaken for them.
+and `evolution` for quantities tabulated against redshift. Each returns a `pandas`
+[@McKinney2010] table of datasets whose data are `numpy` [@Harris2020] arrays of values with
+upper and lower bounds, together with flags for upper and lower limits, the dataset type and
+the method. The conversions are applied in a fixed order (in `number_density`: evaluation of
+parametric fits, IMF, magnitude band, error format, limits, logarithm, normalisation and Hubble
+parameter), so a new dataset needs only a row of metadata. A limit is an ordinary row of its
+dataset, marked by its error columns: `nan` for an upper limit and, for quantities tabulated
+against redshift, `inf` for a lower limit. These markers pass through every conversion
+unchanged, and the loader then flags the rows as limits. Simulation curves are stored in the
+same format and marked `data_sim`, so they can be drawn next to the measurements without being
+mistaken for them.
 
 The test suite loads every dataset of every feature, checks unit conversions against
 hand-computed values, and executes the example notebooks; it runs on Python 3.7 to 3.14 in
