@@ -93,8 +93,7 @@ target convention can be requested (\autoref{fig:example}).
 stellar mass function at $z = 0$ and (c) the black hole–bulge mass relation, with stellar masses
 converted to a @Chabrier2003 IMF; (b) the black hole mass function at $z = 0$; (d) the
 volume-averaged neutral hydrogen fraction of the IGM against redshift, with simulation curves in
-grey. Arrows mark upper and lower limits. Produced by `paper/make_figure1.py` with Matplotlib
-[@Hunter2007].\label{fig:example}](figure1.png)
+grey. Arrows mark upper and lower limits.\label{fig:example}](figure1.png)
 
 Four loader classes cover the shapes of the data: `number_density` for distribution functions
 at a given redshift, `correlation` for scaling relations, `clustering` for correlation lengths
@@ -111,7 +110,8 @@ same format and marked `data_sim`, so they can be drawn next to the measurements
 mistaken for them.
 
 The test suite loads every dataset of every feature, checks unit conversions against
-hand-computed values, and executes the example notebooks; it runs on Python 3.7 to 3.14 in
+hand-computed values, and executes the example notebooks, which plot with Matplotlib
+[@Hunter2007]; it runs on Python 3.7 to 3.14 in
 continuous integration, and the documentation, built on every change, executes the
 notebooks and generates a catalogue of all datasets from the `info.txt` files. One notebook
 combines the high-redshift galaxy and quasar UV and [O III] luminosity functions into binned
@@ -121,8 +121,7 @@ it combines.
 ![Rest-frame UV luminosity functions of galaxies (blue; 18 papers) and of quasars and AGN (red:
 conventional measurements; orange: JWST-selected faint AGN and Little Red Dots; 26 papers in total)
 at $z = 5$–15 in `astrodatapy` 2.4.0, converted to $h = 0.6751$, as drawn by the package's
-`combine.ipynb` notebook without its combined constraints. Arrows mark upper limits. Produced by
-`paper/make_figure2.py`.\label{fig:uvlf}](figure2.png)
+`combine.ipynb` notebook without its combined constraints. Arrows mark upper limits.\label{fig:uvlf}](figure2.png)
 
 # Research impact statement
 
