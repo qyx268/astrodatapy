@@ -36,12 +36,12 @@ if 'qlf_uv_not_combined' in g:
     groups.append((g['qlf_uv_not_combined'], g['qlf_uv_markers'], g['QLF_COMPARISON_COLOR'], 2))
 fig, axes = g['plot_lf_grid'](
     g['UV_REDSHIFTS'], groups=groups, combined_groups=[],
-    shape=(2, 4), figsize=(7.5, 5.6), xlim=g['UV_XLIM'], ylims=g['UV_YLIMS'],
+    shape=(2, 4), figsize=(7.5, 6.0), xlim=g['UV_XLIM'], ylims=g['UV_YLIMS'],
     xlabel=r'$M_{\rm UV}$', ylabel=r'$\log_{10}[\phi/{\rm Mpc^{-3}\ mag^{-1}}]$',
-    legend_axis=0, legend_kwargs={'loc': 'upper center', 'ncol': 7, 'fontsize': 5.5, 'columnspacing': 0.8,
+    legend_axis=0, legend_kwargs={'loc': 'upper center', 'ncol': 6, 'fontsize': 7, 'columnspacing': 0.9,
                                   'handletextpad': 0.2, 'bbox_to_anchor': (0.5, 1.0), 'frameon': False},
     gridspec_kw={'height_ratios': [9, 11]}, figure_legend=True,
-    adjust={'top': 0.83, 'bottom': 0.08, 'left': 0.08, 'right': 0.99, 'hspace': 0.03, 'wspace': 0.03},
+    adjust={'top': 0.78, 'bottom': 0.08, 'left': 0.08, 'right': 0.99, 'hspace': 0.03, 'wspace': 0.03},
 )
 # paper sizes: smaller axis labels away from the panels, and no tick labels at the shared panel edges
 fig.supxlabel(r'$M_{\rm UV}$', fontsize=9, y=0.01)
