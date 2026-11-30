@@ -19,7 +19,7 @@ affiliations:
     index: 1
   - name: "Australia's Climate Simulator (ACCESS-NRI), Australian National University, Canberra, ACT, Australia"
     index: 2
-date: 20 November 2026
+date: 30 November 2026
 bibliography: paper.bib
 ---
 
