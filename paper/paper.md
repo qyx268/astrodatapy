@@ -11,9 +11,14 @@ authors:
   - name: Yuxiang Qin
     orcid: 0000-0000-0000-0000   # CONFIRM: your ORCID
     affiliation: 1
+  - name: Manodeep Sinha
+    orcid: 0000-0002-4845-1228
+    affiliation: 2
 affiliations:
-  - name: The Australian National University, Australia   # CONFIRM: school/centre, and any co-authors
+  - name: The Australian National University, Australia   # CONFIRM: school/centre
     index: 1
+  - name: "Australia's Climate Simulator (ACCESS-NRI), Australian National University, Canberra, ACT, Australia"
+    index: 2
 date: 20 November 2026
 bibliography: paper.bib
 ---
@@ -130,7 +135,7 @@ collaboration, the stellar mass function plotting tool of the MP-Gadget simulati
 used it since 2019, and the Markov chain Monte Carlo calibration framework of the SAGE
 semi-analytic model (`sage-mcmc`) takes its observational constraints from it. The
 high-redshift UV and [O III] luminosity-function constraints combined with the package are
-archived on Zenodo [@Qin2026zenodo]. Five contributors besides the author have added data
+archived on Zenodo [@Qin2026zenodo]. Five contributors besides the authors have added data
 or code through pull requests, and issues from users have shaped the package; for example,
 the per-point bin widths it has returned since version 2.1.0 were requested for likelihood
 analyses.
@@ -145,21 +150,20 @@ of Claude Code (Anthropic), using the Claude Opus 5.5 model; the 74 commits it c
 carry a `Co-Authored-By` trailer. It assisted with porting the package to Python 3 and modern
 packaging, writing tests, continuous integration and documentation, auditing existing
 datasets against their source papers, transcribing tables and reading curves from published
-figures for new datasets, and drafting this paper. The author reviewed every change; from
-version 1.0.0 onwards each was proposed as a pull request and merged by the author. New and
+figures for new datasets, and drafting this paper. YQ reviewed every change; from
+version 1.0.0 onwards each was proposed as a pull request and merged by YQ. New and
 corrected values were checked against the source papers, and the scripts and checks used to
 read values from figures are kept with the data provenance. The design of the package and of
-its data format, and the choice of datasets, are the author's. The code and data written
+its data format, and the choice of datasets, are the authors'. The code and data written
 between 2018 and July 2026 were produced without generative AI.
 
 # Acknowledgements
 
 We thank Balu Sreedhar, Fatma Shaban, Madeline Marshall, Simon Mutch and Varun Nikam for
-their contributions to the package, and Manodeep Sinha and Emanuele Maria Ventura for issues
-and discussions that improved it. We gratefully acknowledge the HPC support from OzSTAR and
+their contributions to the package, and Emanuele Maria Ventura for issues and discussions
+that improved it. We gratefully acknowledge the HPC support from OzSTAR and
 Gadi in Australia. YQ is supported by the Australian Research Council (ARC) Discovery Early
 Career Researcher Award (DECRA) through fellowship #DE240101129.
-<!-- CONFIRM (author): if anyone above becomes a co-author (Manodeep Sinha has been invited), move them from here
-     to the author list. -->
+<!-- CONFIRM (author): if anyone above becomes a co-author, move them from here to the author list. -->
 
 # References
