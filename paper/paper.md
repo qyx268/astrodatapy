@@ -133,14 +133,14 @@ as a dependency. Published studies that used it include the Meraxes work on the 
 morphologies of high-redshift galaxies [@Marshall2019] and on the evolution of black hole
 scaling relations [@Marshall2020], whose public analysis scripts load the comparison data with
 `astrodatapy`, and the study of $z \gtrsim 12$ galaxies observed by JWST of @Qin2023, which
-used it to convert the observations to a common IMF. Outside this collaboration, the stellar
-mass function plotting tool of the MP-Gadget simulation code [@Feng2018; @Bird2022; @Ni2022]
-has used it since 2019, and `sage-mcmc` [@sagemcmc], the Markov chain Monte Carlo calibration
-framework of the SAGE semi-analytic model [@Croton2016], has taken its observational
-constraints from it since 2023. Five contributors besides the authors have added data or code
-through pull requests, and issues from users have shaped the package; for example, the
-per-point bin widths it has returned since version 2.1.0 were requested for likelihood
-analyses.
+used it to convert the observations to a common IMF. Outside DRAGONS, a script in the MP-Gadget
+simulation code (<https://github.com/MP-Gadget/MP-Gadget>) has compared simulated stellar mass
+functions with the data in `astrodatapy` since 2019, and `sage-mcmc`
+(<https://github.com/sage-home/sage-mcmc>), a calibration tool for the SAGE semi-analytic model
+written by one of us (MS), has taken its observational constraints from it since 2023. Five
+contributors besides the authors have added data or code through pull requests, and issues from
+users have shaped the package; for example, the per-point bin widths it has returned since
+version 2.1.0 were requested for likelihood analyses.
 
 # AI usage disclosure
 
