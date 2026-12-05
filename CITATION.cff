@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: >-
+  If you use astrodatapy, please cite the paper below, and also the papers of the
+  datasets you use: their ADS bibcodes are in each feature's info.txt and their
+  BibTeX entries in astrodatapy/data/bibliography.bib.
+title: astrodatapy
+abstract: >-
+  A Python compilation of observational constraints for galaxy formation and
+  reionization models: number densities, scaling relations, clustering and the
+  evolution of the intergalactic medium, converted on loading to the Hubble
+  parameter, initial mass function and units the user asks for.
+type: software
+authors:
+  - family-names: Qin
+    given-names: Yuxiang
+    orcid: "https://orcid.org/0000-0002-4314-1810"
+    affiliation: Research School of Astronomy and Astrophysics, Australian National University
+  - family-names: Sinha
+    given-names: Manodeep
+    orcid: "https://orcid.org/0000-0002-4845-1228"
+    affiliation: Australia's Climate Simulator (ACCESS-NRI), Australian National University
+repository-code: "https://github.com/qyx268/astrodatapy"
+url: "https://astrodatapy.readthedocs.io"
+license: BSD-3-Clause
+keywords:
+  - astronomy
+  - galaxy formation
+  - luminosity functions
+  - reionization
+  - intergalactic medium
+preferred-citation:
+  type: article
+  title: >-
+    astrodatapy: a Python compilation of observational constraints for galaxy
+    formation and reionization models
+  authors:
+    - family-names: Qin
+      given-names: Yuxiang
+      orcid: "https://orcid.org/0000-0002-4314-1810"
+    - family-names: Sinha
+      given-names: Manodeep
+      orcid: "https://orcid.org/0000-0002-4845-1228"
+  journal: arXiv e-prints
+  year: 2026
+  month: 11
+  doi: 10.48550/arXiv.2611.40236
+  url: "https://arxiv.org/abs/2611.40236"

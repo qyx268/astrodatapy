@@ -324,6 +324,33 @@ lists its datasets, and one file per redshift for each dataset. The
 describes these files, the units and the h conversions, and how to add a
 dataset. Pull requests with new data are welcome.
 
+Citing
+======
+
+If you use astrodatapy in your work, please cite
+`Qin & Sinha (2026) <https://arxiv.org/abs/2611.40236>`__ (submitted to the
+Journal of Open Source Software), and also the papers of the datasets you use.
+Each dataset's ADS bibcode is in its feature's ``info.txt`` and in the
+`catalogue of datasets <https://astrodatapy.readthedocs.io/en/latest/astrodatapy/datasets.html>`__,
+and the BibTeX entries of all of them are in
+`bibliography.bib <https://github.com/qyx268/astrodatapy/blob/master/astrodatapy/data/bibliography.bib>`__.
+If you use the combined luminosity function constraints made by ``combine.ipynb``,
+please also cite their `Zenodo record <https://doi.org/10.5281/zenodo.24179374>`__.
+
+.. code-block:: bibtex
+
+    @ARTICLE{Qin2026astrodatapy,
+           author = {{Qin}, Yuxiang and {Sinha}, Manodeep},
+            title = "{astrodatapy: a Python compilation of observational constraints for galaxy formation and reionization models}",
+          journal = {arXiv e-prints},
+             year = 2026,
+            month = nov,
+           eprint = {2611.40236},
+    archivePrefix = {arXiv},
+     primaryClass = {astro-ph.IM},
+              doi = {10.48550/arXiv.2611.40236},
+    }
+
 Contributing and support
 ========================
 
